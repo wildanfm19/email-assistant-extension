@@ -4,7 +4,7 @@
   "version": "1.0",
   "manifest_version": 3,
   "permissions": ["activeTab", "storage"],
-  "host_permissions": ["http://localhost:8080/*", "*://mail.google.com/*"],
+  "host_permissions": ["http://localhost:8080/*", "*://mail.google.com/*" , "https://email-reply-assistant-8fddfa13f8ba.herokuapp.com/*"],
   "content_scripts": [
     {
       "js": ["content.js"],
